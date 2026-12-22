@@ -1,8 +1,20 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"bs-multiupload-tag-button-label-default": "فائل اپ لوڈ کرو"
+	"bs-multiupload-desc": "فائلاں دی بیچ اپ لوڈنگ ݙیندی ہے",
+	"bs-upload-multiupload-link-label": "فائلاں اپ لوڈ کرو",
+	"bs-upload-multiuploaddialogtitle": "فائلاں اپ لوڈ کرو",
+	"bs-deferred-action-apiupload-description": "\"$1\" دی \"$2\" تے اپ لوڈ",
+	"bs-uploader-mime-images-label": "تصویراں",
+	"bs-uploader-mime-files-label": "فائلاں",
+	"bs-uploader-drop-or-click": "فائل اتھاں چھک تے چھوڑو یا اپ لوڈ کیتے فائل چُݨݨ کیتے کلک کرو",
+	"bs-multiupload-tag-button-label-default": "فائل اپ لوڈ کرو",
+	"bs-multiupload-tag-dropzone-label-default": "اپ لوڈ شروع کرݨ کیتے فائل اتھاں چھک تے چھوڑو",
+	"bs-multiupload-tag-error-invalid prefix": "غلط فائل ناں اڳیتر \"$1\"!",
+	"bs-multiupload-tag-error-invalid-categories": "غلط {{PLURAL:$1|کیٹیگری|کیٹیگریاں}}: \"$2\"",
+	"bs-multiupload-tag-hint-reloadpage": "صفحہ ہݨ ولا لوڈ تھیسی"
 }
